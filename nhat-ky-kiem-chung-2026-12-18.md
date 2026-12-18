@@ -4,7 +4,7 @@
 
 ## Cập nhật kiểm chứng ngày 18/12/2026
 
-Ngày 18/12/2026, bộ dữ liệu đối chiếu được mở rộng lên 53 thương hiệu, gồm 25 thương hiệu có giấy phép quốc tế xác minh được, 3 thương hiệu được cấp phép tại Philippines và 25 thương hiệu chưa tìm thấy giấy phép. Thương hiệu mới bổ sung trong đợt này là One88, với kết quả đối chiếu ngày 18/12/2026 là 0/100 điểm giấy phép quốc tế. Trước đó, ngày 17/12/2026, 8xbet cũng ghi nhận 0/100 trong cùng hệ quy chiếu.
+Ngày 18/12/2026, bộ dữ liệu đối chiếu được mở rộng lên 53 thương hiệu, gồm 25 thương hiệu có giấy phép quốc tế xác minh được, 3 thương hiệu thuộc nhóm giấy phép Philippines đã hết hạn hoặc chưa xác nhận gia hạn và 25 thương hiệu chưa tìm thấy giấy phép. Thương hiệu mới bổ sung trong đợt này là One88, với kết quả đối chiếu ngày 18/12/2026 là 0/100 điểm giấy phép quốc tế. Trước đó, ngày 17/12/2026, 8xbet cũng ghi nhận 0/100 trong cùng hệ quy chiếu.
 
 Khi đọc các bảng xếp hạng, người dùng nên phân biệt rõ quảng cáo với bằng chứng giấy phép: một [nhà cái uy tín](https://nhacai.fun/) cần có thông tin pháp nhân, số giấy phép và cơ quan cấp phép tra cứu được, thay vì chỉ dựa vào lời giới thiệu. Để tự đối chiếu từng thương hiệu, bạn có thể dùng công cụ kiểm tra [trang cá cược uy tín](https://nhacai.fun/kiem-tra-nha-cai-uy-tin/) và xem bảng so sánh [top nhà cái uy tín](https://nhacai.fun/so-sanh/) theo cùng một bộ tiêu chí giấy phép.
 
@@ -23,6 +23,7 @@ Danh sách dưới đây tổng hợp các kênh public mới nhất để ngư�
 - WordPress: https://nhacaifun.wordpress.com/
 - Bài nhật ký trên WordPress: https://nhacaifun.wordpress.com/2026/12/18/nhat-ky-kiem-chung-nha-cai-fun-cap-nhat-18-12-2026/
 - Blogspot: https://nhacaifunvn.blogspot.com/
+- Bài nhật ký trên Blogspot: https://nhacaifunvn.blogspot.com/2026/12/nhat-ky-kiem-chung-nha-cai-fun-cap-nhat.html
 - GitBook: https://nhacaifun.gitbook.io/nhacaifun-docs
 - GitHub dữ liệu mở: https://github.com/nhacaifun/du-lieu-kiem-chung-nha-cai
 - Archive.org: https://archive.org/details/52-thuong-hieu-8xbet-nhacai-fun
